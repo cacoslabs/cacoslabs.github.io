@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <!-- Pisolino's launcher icon: ic_launcher_background.xml and ic_launcher_foreground.xml. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2C2466"/><stop offset="1" stop-color="#15122E"/>
+    </linearGradient>
+    <linearGradient id="moon" gradientUnits="userSpaceOnUse" x1="30" y1="30" x2="72" y2="78">
+      <stop offset="0" stop-color="#A9C8FF"/><stop offset="0.5" stop-color="#AE93FF"/><stop offset="1" stop-color="#FF8CC6"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#sky)"/>
+  <g transform="translate(-5.5 -1.8) scale(1.1) translate(-0.4 -2.2)">
+    <path d="M46.92,32.22 A22,22 0 1,0 70.58,61.78 A19,19 0 0,1 46.92,32.22 Z" fill="url(#moon)"/>
+    <path d="M57,43 L57,51 M63,37 L63,57 M69,41 L69,53 M75,45 L75,49" stroke="#EDE7FF" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
