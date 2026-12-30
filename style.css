@@ -164,6 +164,30 @@ h1, h2, h3 { font-family: Lora, Georgia, serif; font-weight: 600; letter-spacing
 .button svg { width: 20px; height: 20px; }
 .note { color: var(--text-soft); font-size: 15px; }
 
+/* QR code to the Play Store, for visitors on a computer. Hidden on phones,
+   which can't scan their own screen. */
+.qr {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 400px;
+  margin-top: 28px;
+  padding: 12px 18px 12px 12px;
+  border-radius: 18px;
+  background: var(--glass);
+  border: 1px solid var(--edge);
+  color: var(--text-soft);
+  font-size: 15px;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.qr:hover { color: var(--text); border-color: rgba(174, 147, 255, 0.5); }
+.qr img { flex: none; width: 96px; height: 96px; border-radius: 10px; }
+.qr b { color: var(--pale); font-weight: 600; }
+.qr-large { flex-direction: column; gap: 12px; margin-top: 34px; padding: 16px 16px 14px; }
+.qr-large img { width: 168px; height: 168px; }
+@media (max-width: 640px) { .qr { display: none; } }
+
 /* Phones */
 .phone {
   position: relative;
